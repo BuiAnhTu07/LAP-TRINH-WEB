@@ -9,6 +9,6 @@ namespace Lab3_HienThiSanPham.ViewModel
         public string Email { get; set; }
         [Required(ErrorMessage = "Vui lòng nhập mật khẩu")]
         [DataType(DataType.Password)]
-        public string PassWord { get; set; }
+        public string Password { get; set; }
     }
 }
