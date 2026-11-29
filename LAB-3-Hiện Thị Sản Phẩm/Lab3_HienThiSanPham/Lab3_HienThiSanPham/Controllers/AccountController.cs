@@ -109,5 +109,13 @@ namespace Lab3_HienThiSanPham.Controllers
 
             return RedirectToAction("Index", "Home");
         }
+        [HttpPost]
+        [Authorize]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> Logout()
+        {
+            await HttpContext.SignOutAsync(CookieAuthenticationDefaults.AuthenticationScheme);
+            return RedirectToAction("Index", "Home");
+        }
     }
 }
